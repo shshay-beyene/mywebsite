@@ -1,0 +1,192 @@
+/* ---------- GENERAL STYLES ---------- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f3;
+    color: #222;
+}
+
+header {
+    background: #0a3d62;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    background: #1e3799;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+h1, h2 {
+    color: #0a3d62;
+}
+
+button, .btn {
+    background: #0a3d62;
+    padding: 12px 18px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+button:hover, .btn:hover {
+    background: #1e3799;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    margin-top: 30px;
+    background: #0a3d62;
+    padding: 25px;
+    text-align: center;
+    color: white;
+}
+
+/* ---------- IMAGES ---------- */
+.hero-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    height: 300px;
+}
+
+.section-img {
+    width: 50%;
+    display: block;
+    margin: auto;
+    margin-top: 0px;
+}
+/* ============================================================
+   EXTRA STYLE FOR HEADER & FOOTER
+   ============================================================ */
+
+/* ---------- HEADER STYLING ---------- */
+header {
+    background: linear-gradient(to right, #0a3d62, #1e3799, #0c427d);
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 5px solid #f1c40f;
+
+    letter-spacing: 1px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px black;
+    font-weight: bold;
+}
+
+/* Navigation Bar Enhancements */
+nav {
+    background: #1e3799;
+    padding: 18px;
+    border-bottom: 3px solid #0a3d62;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+}
+
+nav a {
+    font-size: 18px;
+    margin: 0 18px;
+    transition: 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: #f1c40f;
+    font-size: 19px;
+    text-shadow: 1px 1px 2px #000;
+}
+
+/* ---------- FOOTER STYLING ---------- */
+footer {
+    background: linear-gradient(to right, #0a3d62, #1e3799);
+    padding: 35px 20px;
+    color: white;
+    text-align: center;
+    border-top: 5px solid #f1c40f;
+    margin-top: 50px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.4);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Footer text decoration */
+footer p, footer a {
+    color: #f8f8f8;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #f1c40f;
+    text-decoration: underline;
+}
+
+/* Icons / Social Link Styling */
+footer .social {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+footer .social a {
+    margin: 0 8px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+footer .social a:hover {
+    transform: scale(1.2);
+}
+
+/* Strong emphasis for footer labels */
+footer strong {
+    color: #f1c40f;
+    font-weight: bold;
+}
+footer a {
+    color: #f1c40f;
+    margin: 0 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+.personal-img{
+    width: 10%;
+}
+.section-img1{
+    width: 10%;
+    display: block;
+    margin: auto;
+    margin-top: 0px;
+}
